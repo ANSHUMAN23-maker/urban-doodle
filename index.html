@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Concert Tickets</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        header {
+            width: 100%;
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #1e1e1e 0%, #000000 100%);
+            border-bottom: 1px solid #333;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        header p {
+            color: #aaaaaa;
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+        main {
+            width: 100%;
+            max-width: 900px;
+            padding: 50px 20px;
+            box-sizing: border-box;
+            flex-grow: 1;
+        }
+        .widget-container {
+            background-color: #1e1e1e;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            min-height: 400px; /* Prevents layout shift while the widget loads */
+        }
+        footer {
+            width: 100%;
+            padding: 30px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            background-color: #0a0a0a;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tour Dates & Tickets</h1>
+        <p>Secure your spot or RSVP for upcoming shows below</p>
+    </header>
+
+    <main>
+        <div class="widget-container">
+            <!-- Bandsintown Events Widget -->
+            <script charset="utf-8" src="https://widgetv3.bandsintown.com/main.min.js"></script>
+            <a class="bit-widget-initializer" 
+               data-artist-name="ANSHUMAN PATI" 
+               data-background-color="rgba(30,30,30,1)" 
+               data-separator-color="rgba(51,51,51,1)" 
+               data-text-color="rgba(255,255,255,1)" 
+               data-font="Helvetica" 
+               data-auto-style="true">
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Live Tour. All rights reserved.
+    </footer>
+
+</body>
+</html>
